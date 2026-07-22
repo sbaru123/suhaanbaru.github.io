@@ -8,7 +8,7 @@ Always exploring new technologies and building projects that connect **software 
 
 ## Links
 - [LinkedIn](https://www.linkedin.com/in/suhaan-baru-347881321/)  
-- [Resume (PDF)](Suhaan_Baru_Resume.pdf)  
+- [Resume (PDF)](Suhaan-Baru-Resume.pdf)  
 
 ---
 
